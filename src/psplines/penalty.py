@@ -60,11 +60,10 @@ def difference_matrix(n: int, order: int = 2) -> csr_matrix:
     # number of rows
     m = n - order
     # offsets for diagonals: 0,1,...,order
-    offsets = np.arange(order + 1)
+    offsets = list(range(order + 1))
     # build each diagonal of length m
-    data = [((-1) ** (order - k)) * comb(order, k) * np.ones(m) for k in offsets]
-    D = diags(data, offsets, shape=(m, n), format="csr")
-    return D
+    data = [np.full(m, float((-1) ** (order - k) * comb(order, k))) for k in offsets]
+    return diags(data, offsets, shape=(m, n), format="csr")
 
 
 def divided_difference_matrix(x: np.ndarray, order: int = 2) -> csr_matrix:

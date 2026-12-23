@@ -2,7 +2,7 @@
 
 **Documentation:** <https://psplines.graysonbellamy.dev/>
 
-[![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+[![Python Version](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
 **PSplines** is a high-performance Python library for univariate penalized B-spline (P-spline) smoothing, implementing the methods described in Eilers & Marx (2021). It provides efficient sparse-matrix implementations with analytical uncertainty quantification and a parametric bootstrap.
@@ -206,7 +206,7 @@ The library implements efficient algorithms for:
 
 ## Requirements
 
-- Python >= 3.10
+- Python >= 3.11
 - NumPy >= 1.24
 - SciPy >= 1.9
 - Matplotlib >= 3.4 (for plotting utilities)
