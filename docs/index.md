@@ -1,3 +1,7 @@
+---
+seo_title: "psplines: P-Spline Smoothing in Python (Penalized B-Splines)"
+---
+
 # PSplines: Penalized B-Spline Smoothing for Python
 
 [![Python Version](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)

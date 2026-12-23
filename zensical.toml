@@ -48,6 +48,7 @@ nav = [
 # Theme
 # ----------------------------------------------------------------------------
 [project.theme]
+custom_dir = "overrides"
 # "classic" preserves the traditional Material for MkDocs look of the old site.
 variant = "classic"
 language = "en"
