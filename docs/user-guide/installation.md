@@ -4,7 +4,7 @@ This guide covers the various ways to install PSplines and its dependencies.
 
 ## Requirements
 
-PSplines requires Python 3.10 or later and depends on several scientific computing packages:
+PSplines requires Python 3.11 or later and depends on several scientific computing packages:
 
 ### Core Dependencies
 
