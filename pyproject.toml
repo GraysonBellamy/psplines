@@ -1,7 +1,7 @@
 [project]
 name = "psplines"
 dynamic = ["version"]
-description = "Implementation of PSplines in Python"
+description = "P-spline (penalized B-spline) smoothing for Python, with derivatives, uncertainty and automatic smoothing selection"
 readme = "README.md"
 license = {file = "LICENSE"}
 authors = [
