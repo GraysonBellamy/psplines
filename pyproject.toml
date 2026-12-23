@@ -30,6 +30,7 @@ dependencies = [
 [project.urls]
 Homepage = "https://github.com/graysonbellamy/psplines"
 Repository = "https://github.com/graysonbellamy/psplines"
+Documentation = "https://psplines.graysonbellamy.dev/"
 Issues = "https://github.com/graysonbellamy/psplines/issues"
 
 [build-system]
