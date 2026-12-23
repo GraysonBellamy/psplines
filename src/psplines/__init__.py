@@ -1,4 +1,4 @@
-__version__ = "0.3.0"
+__version__ = "0.3.1"
 
 from .basis import b_spline_basis
 from .core import DerivConstraint, PSpline, ShapeConstraint, SlopeZeroConstraint

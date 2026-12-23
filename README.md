@@ -270,6 +270,11 @@ If you use PSplines in your research, please cite:
 
 ## Changelog
 
+### Version 0.3.1
+- The PyPI page now links to the documentation at
+  <https://psplines.graysonbellamy.dev/> and has a clearer description. No
+  code changes.
+
 ### Version 0.3.0
 - **Removed: the Bayesian fit.** `PSpline.bayes_fit`, `posterior_draws`,
   the `trace` and `lambda_post` attributes, `plot_lam_trace`,
