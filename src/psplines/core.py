@@ -15,7 +15,7 @@ Based on Eilers & Marx (2021): Chapters 2, 3, and 8.
 from __future__ import annotations
 
 from dataclasses import dataclass, field
-from typing import TYPE_CHECKING
+from typing import TYPE_CHECKING, cast
 
 if TYPE_CHECKING:
     from numpy.typing import ArrayLike, NDArray
@@ -536,7 +536,7 @@ class PSpline:
                 stype,
                 mask=mask,
             )
-        return self.shape_kappa * P_shape
+        return cast("sp.spmatrix", self.shape_kappa * P_shape)
 
     def _fit_shape_constrained(self, fam: Family) -> None:
         """
@@ -997,7 +997,7 @@ class PSpline:
         """
         if self._Ainv is None or self.phi_ is None:
             raise FittingError("Uncertainty not computed. Call fit() first.")
-        return self.phi_ * self._Ainv
+        return cast("np.ndarray", self.phi_ * self._Ainv)
 
     def _validate_query_points(self, x_new: ArrayLike) -> NDArray:
         """Validate and convert query points to 1-D array."""
